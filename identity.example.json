@@ -1,0 +1,19 @@
+{
+  "_说明": "放到 data/NarakaUID/identity.json 生效。所有键都可选；不建此文件则为默认行为（单 device、直连、单账号）。",
+  "_device_ids": "轮换用的 device_id 列表。注意：实测换 device_id 对『操作频繁』完全无效，留空即可",
+  "_proxies": "出口代理列表（http:// 或 socks5://）。代理在请求层按条生效，不碰本机任何网络配置；只有实测证明限流挂在 IP 上时才有意义",
+  "device_ids": [],
+  "proxies": [],
+  "pool_size": 2,
+  "cooldown_base": 30,
+  "cooldown_max": 900,
+  "accounts": [
+    {
+      "heybox_id": "填备用账号的 heybox_id",
+      "cookies": {
+        "user_pkey": "填该账号的 user_pkey",
+        "user_heybox_id": "填该账号的 heybox_id"
+      }
+    }
+  ]
+}
